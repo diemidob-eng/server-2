@@ -1,0 +1,21 @@
+sidebar-title: "HOLLOW SMP"
+currency-symbol: "$"
+starting-balance: 0
+default-sign-amount: 100
+
+rewards:
+  # Based on the advancement frame type
+  task: 50          # normal advancement
+  goal: 150         # rounded frame
+  challenge: 500    # hardest tier
+  # Per-advancement overrides (harder = more money)
+  overrides:
+    "minecraft:story/mine_diamond": 200
+    "minecraft:nether/return_to_sender": 400
+    "minecraft:nether/create_full_beacon": 1000
+    "minecraft:adventure/kill_all_mobs": 1500
+    "minecraft:adventure/adventuring_time": 1500
+    "minecraft:husbandry/complete_catalogue": 1200
+    "minecraft:nether/all_effects": 2500
+    "minecraft:end/kill_dragon": 1000
+    "minecraft:end/elytra": 800

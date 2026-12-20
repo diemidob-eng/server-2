@@ -1,0 +1,15 @@
+name: CoreHud
+version: 1.0.0
+main: dev.corehud.CoreHud
+api-version: '26.4'
+description: HOLLOW SMP sidebar, advancement currency and shop signs
+commands:
+  balance:
+    description: Show a balance
+    aliases: [bal, money]
+  pay:
+    description: Send money to a player
+permissions:
+  corehud.sign.create:
+    description: Create [Shop] signs
+    default: true
